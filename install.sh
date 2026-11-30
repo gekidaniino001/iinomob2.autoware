@@ -16,7 +16,7 @@ sudo rm /etc/ros/rosdep/sources.list.d/20-default.list
 
 rosdep update
 
-rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO
+rosdep install -y --from-paths src --ignore-src --rosdistro $ROS_DISTRO -r --skip-keys="mqtt_birdge"
 
 colcon build --symlink-install --cmake-args -DCMAKE_BUILD_TYPE=Release
 
